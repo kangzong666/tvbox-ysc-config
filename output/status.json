@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 01:11:59",
+  "updated_at": "2026-12-16 05:31:35",
   "repo": "kangzong666/tvbox-ysc-config",
   "sources": [
     {
       "id": "feimao",
       "name": "肥猫",
       "ok": true,
-      "used_url": "https://6296.kstore.vip/facat.json",
+      "used_url": "http://肥猫.net/tv",
       "error": null
     },
     {
